@@ -4,8 +4,8 @@
   "description": "Custom PC builds and computer repair in Greenville, SC.",
   "start_url": "./",
   "display": "browser",
-  "background_color": "#e8eef5",
-  "theme_color": "#e8eef5",
+  "background_color": "#f7f6f1",
+  "theme_color": "#f7f6f1",
   "icons": [
     {
       "src": "favicon.svg",

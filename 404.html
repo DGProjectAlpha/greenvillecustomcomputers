@@ -2,17 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Greenville Custom Computers</title>
   <meta name="description" content="That page does not exist. Return to Greenville Custom Computers for custom PC builds and computer repair in Greenville, SC.">
   <meta name="robots" content="noindex">
-  <meta name="theme-color" content="#e8eef5" media="(prefers-color-scheme: light)" id="meta-theme-color">
-  <meta name="theme-color" content="#0d1218" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f7f6f1" media="(prefers-color-scheme: light)" id="meta-theme-color">
+  <meta name="theme-color" content="#161e1b" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/outfit-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=ux14">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/fonts/outfit-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/styles.css?v=shop1">
   <script>
     (function () {
       try {
@@ -27,34 +27,26 @@
     })();
   </script>
 </head>
-<body class="page-bg" data-accent="teal">
+<body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <div class="theme-controls">
-        <button class="theme-swatch" type="button" aria-label="Cycle theme color" title="Cycle theme color"></button>
-        <button class="theme-mode" type="button" aria-label="Color mode" title="Toggle light and dark mode">
-          <span class="theme-mode-label">light</span>
-        </button>
-      </div>
-      <a class="logo" href="index.html">
-        <span class="logo-text">
-          <strong>Greenville Custom Computers</strong>
-          <span>Greenville, SC</span>
-        </span>
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true"><img src="/favicon.svg" alt="" width="36" height="36"></span>
+        <span>Greenville <small>Custom Computers</small></span>
       </a>
-      <span aria-hidden="true" style="width:2.65rem;height:2.65rem;"></span>
+      <button class="theme-mode" type="button" aria-label="Dark mode" aria-pressed="false" hidden>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
     </div>
   </header>
-  <main id="main" class="section">
-    <div class="wrap">
-      <p class="section-kicker">404</p>
-      <h1>This page is not on the bench.</h1>
-      <p class="section-intro">The link may be old, or the page never existed. Head back to the shop homepage for custom PC builds and computer repair in Greenville, SC.</p>
-      <p style="margin-top: 1.5rem;">
-        <a class="btn btn-primary" href="index.html">Back to home</a>
-      </p>
+  <main class="error-page section">
+    <div class="wrap section-heading">
+      <p class="kicker">404</p>
+      <h1>Page not found</h1>
+      <p>Head back to the homepage for custom PC builds and computer repair in Greenville, SC.</p>
+      <div><a class="button" href="/">Back to home</a></div>
     </div>
   </main>
-  <script src="js/main.js" defer></script>
+  <script src="/js/main.js?v=shop1" defer></script>
 </body>
 </html>
