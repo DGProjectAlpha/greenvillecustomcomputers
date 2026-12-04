@@ -9,10 +9,10 @@ Plain HTML, CSS, and JavaScript. No build step, no frameworks, no npm dependenci
 From the repository root:
 
 ```bash
-python3 -m http.server 8080
+python3 -m http.server 3000
 ```
 
-Then open [http://localhost:8080](http://localhost:8080).
+Then open [http://localhost:3000](http://localhost:8080).
 
 ## GitHub Pages
 
@@ -23,7 +23,7 @@ Published from the `main` branch, serving `/`, with custom domain `greenvillecus
 ## Structure
 
 ```
-index.html                 Homepage (hero → about → services → contact)
+index.html                 Homepage (hero → services → process → about → contact)
 404.html
 css/styles.css
 js/main.js
